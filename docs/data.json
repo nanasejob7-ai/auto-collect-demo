@@ -1087,5 +1087,14 @@
     "source": "気象庁 予報データ",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "fetched_at": "2026-12-03T01:44:10+09:00"
+  },
+  {
+    "date": "2026-12-04",
+    "weather": "晴れ",
+    "temp_max": "15",
+    "temp_min": null,
+    "source": "気象庁 予報データ",
+    "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
+    "fetched_at": "2026-12-04T05:57:32+09:00"
   }
 ]
