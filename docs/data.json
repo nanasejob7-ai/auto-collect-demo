@@ -1258,5 +1258,14 @@
     "source": "気象庁 予報データ",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "fetched_at": "2026-12-22T11:37:55+09:00"
+  },
+  {
+    "date": "2026-12-23",
+    "weather": "晴れ　昼過ぎ　から　くもり　所により　夜遅く　雨",
+    "temp_max": "13",
+    "temp_min": null,
+    "source": "気象庁 予報データ",
+    "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
+    "fetched_at": "2026-12-23T10:14:24+09:00"
   }
 ]
