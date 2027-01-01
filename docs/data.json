@@ -1339,5 +1339,14 @@
     "source": "気象庁 予報データ",
     "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
     "fetched_at": "2026-12-31T10:38:19+09:00"
+  },
+  {
+    "date": "2027-01-01",
+    "weather": "晴れ　昼過ぎ　から　夕方　くもり　所により　雨　で　雷を伴う",
+    "temp_max": "15",
+    "temp_min": null,
+    "source": "気象庁 予報データ",
+    "source_url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
+    "fetched_at": "2027-01-01T10:51:54+09:00"
   }
 ]
